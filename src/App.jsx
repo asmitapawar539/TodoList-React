@@ -43,7 +43,7 @@ function App() {
         <div className="addtodo">
           <h1 className='text-xl font-bold m-3'>Add a Todo</h1>
           <input type="text" onChange={handleChange} value={todo} className='w-80' />
-          <button onClick={handleAdd} className='bg-violet-800 hover:bg-violet-950 p-3 py-1 text-white rounded-md mx-8 font-bold'>Add</button>
+          <button onClick={handleAdd} className='bg-violet-800 hover:bg-violet-950 p-3 m-5 py-1 text-white rounded-md mx-8 font-bold'>Add</button>
         </div>
         <h1 className='text-xl font-bold'>Your Todos</h1>
         <div className="todos">
